@@ -1,0 +1,1 @@
+{"lastError": "status endpoint unreachable from this sandboxed session: plain HTTP to raw IP 159.203.139.141:8080 is blocked (direct connection refused; the egress proxy only tunnels HTTPS CONNECT)", "lastErrorAt": "2026-12-07T09:24:03Z"}
